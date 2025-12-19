@@ -1,0 +1,24 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "zilko.build_helper_collision_fix",
+	"name": "Build Helper Collision Fix",
+	"version": "v1.0.0",
+	"developer": "Zilko",
+	"description": "fix a bug with build helper",
+	"links": {
+		"source": "https://github.com/Zilko/build-helper-collision-fix"
+	},
+	"settings": {
+		"disable": {
+			"name": "Disable",
+			"type": "bool",
+			"default": false
+		}
+	}
+}
